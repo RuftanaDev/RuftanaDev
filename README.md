@@ -1,6 +1,5 @@
-- 👋 Hi, I’m @RuftanaDev
+- 👋 Hi, I’m ZeroCool here
 - 👀 I’m interested in Programming
-- 🌱 I’m currently learning Java
 - 💞️ I’m looking to collaborate on......
 - 📫 How to reach me is by doing a little bit of digging on the internet
 - 😄 Pronouns: He/Him
